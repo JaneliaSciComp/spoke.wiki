@@ -2,6 +2,7 @@
 
 * [How do you select each of the three processing modes?](#Q1)
 * [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#Q2)
+* [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#Q2)
 
 ***
 
@@ -11,7 +12,7 @@
 #Q2
 *What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?* 
 
-The properties {waveformAmpUnits,thresholdType} can each be 'volts' or 'rmsMultiple'.
+The properties {waveformAmpUnits,thresholdType} can each be either 'volts' or 'rmsMultiple'.
 
 For spike-triggered waveform mode, all of the 4 possible combinations have distinct uses and characteristics:
 
