@@ -1,14 +1,17 @@
 
 
-* [How do you select each of the three processing modes?](#question)
-* [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#answer)
+* [How do you select each of the three processing modes?](#q1)
+
+
+
+* [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#q2)
 
 ***
 
-<a id="question"></a>
+<a id="q1"></a>
 *How do you select each of the three processing modes?*
 
-<a id="answer"></a>
+<a id="q2"></a>
 *What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?* 
 
 The properties {waveformAmpUnits,thresholdType} can each be either 'volts' or 'rmsMultiple'.
