@@ -1,6 +1,6 @@
 # Overview
 The Spoke processing pipeline for each of the three current display modes:
-!
+![](https://github.com/JaneliaSciComp/spoke/blob/master/wiki/pipeline.png)
 
 # Description
 A brief description of each of the processing stages during each timer period:
