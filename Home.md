@@ -1,2 +1,3 @@
 * [[FAQ]]
 * [[Processing Pipeline]]
+* [[Troubleshooting]]
