@@ -2,7 +2,6 @@
 
 * [How do you select each of the three processing modes?](#Q1)
 * [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#Q2)
-* [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#Q2)
 
 ***
 
