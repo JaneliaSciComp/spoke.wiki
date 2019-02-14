@@ -1,5 +1,5 @@
 
-This is a placeholder page for potential future FAQ. 
+**This is a placeholder page for potential future FAQ. **
 
 * [What are the use cases for "volts" versus "RMS Multiple" values for the threshold or display units?](#q2)
 
